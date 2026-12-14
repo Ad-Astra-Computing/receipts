@@ -30,7 +30,7 @@
           #   nix run nixpkgs#prefetch-npm-deps -- verifier/package-lock.json
           npmDeps = pkgs.fetchNpmDeps {
             src = ./verifier;
-            hash = "sha256-obhoYPCdxoHBiQYuk/MGXpLSa/M1/+CAyn7Bz/NQcVU=";
+            hash = "sha256-8MCwFgUo9KbMiryEIMN6qxM0ayzulcH0kNGa0ObEArs=";
           };
           # npm run build typechecks and bundles; it does not run vitest,
           # so without this `nix flake check` reported a green verifier
